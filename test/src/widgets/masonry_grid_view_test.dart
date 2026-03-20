@@ -1,7 +1,7 @@
 import 'package:flutter/gestures.dart';
 import 'package:flutter/widgets.dart';
-import 'package:staggered_grid_view_plus/src/widgets/masonry_grid_view.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:staggered_grid_view_plus/src/widgets/masonry_grid_view.dart';
 
 import '../../common.dart';
 

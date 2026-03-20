@@ -1,7 +1,7 @@
 import 'package:flutter/widgets.dart';
+import 'package:flutter_test/flutter_test.dart';
 import 'package:staggered_grid_view_plus/src/widgets/staggered_grid.dart';
 import 'package:staggered_grid_view_plus/src/widgets/staggered_grid_tile.dart';
-import 'package:flutter_test/flutter_test.dart';
 
 import '../../common.dart';
 

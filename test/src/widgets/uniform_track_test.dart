@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:staggered_grid_view_plus/src/widgets/uniform_track.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:staggered_grid_view_plus/src/widgets/uniform_track.dart';
 
 import '../../common.dart';
 
